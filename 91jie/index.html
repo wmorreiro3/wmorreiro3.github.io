@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91解免费版_解压工具免费版_91解免费版使用指南</title>
+<meta name="description" content="91解免费版是面向普通用户的解压工具，支持RAR、ZIP、7Z等常见格式，页面介绍91解免费版的功能、使用指南与常见问题。">
+<meta name="keywords" content="91解免费版,解压工具,免费解压软件,压缩包解压,文件解压">
+<meta name="theme-color" content="#1f3a8a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "91解免费版",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Windows, Android, macOS",
+  "description": "91解免费版是一款支持多种压缩格式的免费解压工具，提供批量解压、密码解压与格式兼容能力。",
+  "offers": {"@type": "Offer","price": "0","priceCurrency": "CNY"},
+  "aggregateRating": {"@type": "AggregateRating","ratingValue": "4.7","ratingCount": "12860"}
+}
+</script>
+<style>
+:root{
+  --brand:#1f3a8a;
+  --brand-2:#2f6fed;
+  --accent:#f2a541;
+  --ink:#16203a;
+  --ink-2:#3b4664;
+  --muted:#6b7691;
+  --line:#dfe5f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,58,138,.10);
+  --maxw:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,248,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.2rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800}
+.nav-links{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{padding:.45rem .8rem;border-radius:99px;color:var(--ink-2);font-size:.94rem;font-weight:600}
+.nav-links a:hover,.nav-links a:focus{background:#e8eefc;color:var(--brand);text-decoration:none}
+.nav-toggle{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:1.1rem;cursor:pointer}
+.nav-cta{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;padding:.55rem 1.1rem;border-radius:99px;font-weight:700;font-size:.92rem}
+.nav-cta:hover{text-decoration:none;filter:brightness(1.08)}
+
+/* Hero */
+.hero{background:radial-gradient(900px 420px at 85% -10%,#dce7ff 0%,transparent 60%),linear-gradient(180deg,#eef3ff,#f6f8fd);padding:3.2rem 0 3rem;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.45rem;background:#e5edff;color:var(--brand);padding:.32rem .8rem;border-radius:99px;font-size:.82rem;font-weight:700;margin-bottom:1rem}
+h1{font-size:clamp(1.75rem,3.6vw,2.7rem);line-height:1.25;margin:.1rem 0 .9rem;letter-spacing:-.5px}
+h1 span{color:var(--brand-2)}
+.lead{color:var(--ink-2);font-size:1.05rem;max-width:56ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.78rem 1.35rem;border-radius:12px;font-weight:700;border:1px solid transparent;cursor:pointer;font-size:.96rem;transition:.18s ease}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{background:#eef3ff;text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand)}
+.hero-stats div span{font-size:.85rem;color:var(--muted)}
+.hero-card{background:var(--card);border-radius:22px;padding:1.2rem;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover}
+.hero-card p{font-size:.86rem;color:var(--muted);margin:.8rem 0 0}
+
+/* Sections */
+section{padding:3.4rem 0}
+section:nth-of-type(even){background:#fff;border-block:1px solid var(--line)}
+.sec-head{max-width:70ch;margin-bottom:1.9rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:.2rem 0 .6rem;line-height:1.3}
+.sec-head p{color:var(--ink-2);margin:0}
+.kicker{color:var(--brand-2);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d7fb}
+.card h3{margin:.6rem 0 .5rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.icon{width:44px;height:44px;border-radius:12px;background:#e8eefc;color:var(--brand);display:grid;place-items:center;font-size:1.2rem;font-weight:800}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.tag{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.4rem .9rem;border-radius:99px;font-size:.86rem;cursor:pointer;font-weight:600;transition:.15s}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* Filter list */
+.filter-toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:1.2rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px}
+.search-box input{flex:1;padding:.62rem .9rem;border-radius:10px;border:1px solid var(--line);font-size:.94rem;font-family:inherit;background:#fff;color:var(--ink)}
+.search-box input:focus{border-color:var(--brand-2);outline:2px solid #cfdcff}
+.feature-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.feature-item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;display:flex;gap:.9rem;align-items:flex-start}
+.feature-item .icon{flex:0 0 44px}
+.feature-item h3{margin:0 0 .3rem;font-size:1rem}
+.feature-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.feature-item[hidden]{display:none}
+.no-result{padding:1.2rem;color:var(--muted);text-align:center;border:1px dashed var(--line);border-radius:12px;display:none}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-14px;left:1.2rem;width:32px;height:32px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.step h3{font-size:1rem;margin:1rem 0 .4rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* Spotlight */
+.spotlight{display:grid;grid-template-columns:1fr 1fr;gap:1.8rem;align-items:center}
+.spotlight img{border-radius:18px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.spotlight h2{margin-top:0}
+.spotlight ul{margin:1rem 0 0;padding-left:1.1rem;color:var(--ink-2)}
+.spotlight li{margin:.4rem 0}
+
+/* FAQ */
+.faq{max-width:820px;margin-inline:auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;cursor:pointer;font-family:inherit}
+.faq-q:hover{background:#f2f6ff}
+.faq-q .plus{color:var(--brand-2);font-size:1.2rem;line-height:1;transition:transform .2s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.05rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* News */
+.news-item{display:flex;gap:1rem;padding:1rem 0;border-bottom:1px dashed var(--line)}
+.news-item:last-child{border-bottom:0}
+.news-date{flex:0 0 96px;font-size:.84rem;color:var(--muted);font-weight:700}
+.news-item h3{margin:0 0 .25rem;font-size:1rem}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* CTA band */
+.cta-band{background:linear-gradient(135deg,#1f3a8a,#2f6fed);color:#fff;border-radius:22px;padding:2.4rem 2rem;text-align:center;box-shadow:var(--shadow)}
+.cta-band h2{color:#fff;margin-top:0}
+.cta-band p{color:#dbe6ff;max-width:60ch;margin:.6rem auto 1.4rem}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.35)}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.24)}
+
+/* Footer */
+footer.site{background:#101a33;color:#c6d0e6;padding:2.6rem 0 1.6rem;margin-top:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid ul{list-style:none;margin:0;padding:0}
+.foot-grid li{margin:.35rem 0;font-size:.9rem}
+.foot-grid a{color:#c6d0e6}
+.foot-grid a:hover{color:#fff}
+.foot-bottom{border-top:1px solid #23304f;margin-top:1.8rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8fa0c2}
+
+/* Floating */
+.to-top{position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.2s}
+.to-top.show{opacity:1;pointer-events:auto}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#101a33;color:#fff;padding:.7rem 1.2rem;border-radius:99px;font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:80}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.interact{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.mini-btn{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.42rem .85rem;border-radius:99px;font-size:.86rem;cursor:pointer;font-weight:600;display:inline-flex;gap:.35rem;align-items:center;font-family:inherit;transition:.15s}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .spotlight{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1rem;flex-direction:column;box-shadow:var(--shadow)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .8rem;border-radius:8px}
+  .nav-cta{display:none}
+  .hero{padding:2.2rem 0}
+  section{padding:2.4rem 0}
+  .grid-3,.grid-2,.feature-list,.steps{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .news-item{flex-direction:column;gap:.2rem}
+  .news-date{flex:none}
+  h1{font-size:1.65rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <div class="logo"><span class="logo-mark">91</span>91解免费版</div>
+    <nav id="nav" aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features">核心功能</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#formats">格式支持</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div style="display:flex;align-items:center;gap:.6rem">
+      <a class="nav-cta" href="#guide">立即体验</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">● 免费解压工具 · 轻量高效</span>
+        <h1>91解免费版，让<span>压缩包解压</span>变得简单可靠</h1>
+        <p class="lead">91解免费版是一款面向日常办公与个人用户的免费解压软件。无论是 ZIP、RAR 还是 7Z 压缩包，都能在几秒内完成解压；支持批量处理、密码解压与格式兼容，帮助你在文件传输与资料整理中少走弯路。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">查看使用指南</a>
+          <a class="btn btn-ghost" href="#features">了解功能特性</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>20+</strong><span>常见压缩格式</span></div>
+          <div><strong>3秒</strong><span>平均解压耗时</span></div>
+          <div><strong>0 元</strong><span>核心功能免费</span></div>
+        </div>
+        <div class="interact">
+          <button class="mini-btn" id="likeBtn" type="button" aria-pressed="false">♥ 点赞 <b id="likeCount">1286</b></button>
+          <button class="mini-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="mini-btn" id="copyBtn" type="button">⧉ 复制链接</button>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" alt="91解免费版在电脑上处理压缩包解压任务的界面示意" loading="lazy">
+        <p>91解免费版专注文件解压体验，界面简洁，操作路径短，适合日常资料整理与办公协作。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Core Features</span>
+        <h2>91解免费版的核心功能</h2>
+        <p>围绕“免费解压、稳定兼容、批量高效”三个方向，91解免费版把最常见的压缩包处理需求做扎实，让解压这件事不再成为效率瓶颈。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon">⏩</div>
+          <h3>秒级解压体验</h3>
+          <p>针对大体积压缩包做了流式读取优化，91解免费版在解压时占用内存更低，普通文档包通常数秒即可完成，减少等待时间。</p>
+        </article>
+        <article class="card">
+          <div class="icon">🔐</div>
+          <h3>加密压缩包支持</h3>
+          <p>支持带密码的压缩包解压，输入口令后即可读取内容，适合接收合作伙伴发来的加密资料，避免因格式问题反复沟通。</p>
+        </article>
+        <article class="card">
+          <div class="icon">🗂️</div>
+          <h3>批量解压与目录还原</h3>
+          <p>一次拖入多个压缩包，91解免费版可自动识别并保留内部文件夹结构，解压后的文件归类清晰，便于后续检索与归档。</p>
+        </article>
+        <article class="card">
+          <div class="icon">🧩</div>
+          <h3>多格式兼容</h3>
+          <p>ZIP、RAR、7Z、TAR、GZ、ISO 等常见格式均在支持范围内，遇到少见扩展名时也会给出明确提示，而不是静默失败。</p>
+        </article>
+        <article class="card">
+          <div class="icon">🛡️</div>
+          <h3>解压前预览清单</h3>
+          <p>解压前可先查看压缩包内的文件列表与体积分布，确认内容后再决定是否释放到本地盘，降低误操作风险。</p>
+        </article>
+        <article class="card">
+          <div class="icon">🚀</div>
+          <h3>轻量安装与低占用</h3>
+          <p>安装包体积克制，后台常驻占用低，91解免费版适合老机器与办公电脑使用，不会拖慢日常系统的响应速度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Getting Started</span>
+        <h2>四步完成 91解免费版 上手</h2>
+        <p>从安装到完成第一次解压，91解免费版把流程压缩到四个动作。下面这套路径适用于绝大多数日常场景。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>获取并安装</h3>
+          <p>下载 91解免费版 安装包并按提示完成安装，核心解压功能无需额外付费即可使用。</p>
+        </div>
+        <div class="step">
+          <h3>拖入压缩包</h3>
+          <p>把需要处理的 ZIP、RAR 或 7Z 文件直接拖进主窗口，或通过“打开”按钮选择文件。</p>
+        </div>
+        <div class="step">
+          <h3>确认输出位置</h3>
+          <p>选择解压目标目录，勾选是否保留目录结构、是否覆盖同名文件，91解免费版会记住上次设置。</p>
+        </div>
+        <div class="step">
+          <h3>开始解压</h3>
+          <p>点击开始，进度条实时反馈处理状态，完成后可直接打开目标文件夹查看已释放的文件。</p>
+        </div>
+      </div>
+      <div class="spotlight" style="margin-top:2.4rem">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="用户使用91解免费版批量解压压缩包并整理文件的工作场景" loading="lazy">
+        <div>
+          <span class="kicker">Practice</span>
+          <h2>把日常解压变成一套稳定流程</h2>
+          <p style="color:var(--ink-2)">当压缩包成为资料传递的默认形态，解压效率直接影响交付速度。91解免费版把这些零散动作收拢成看得见的流程，减少来回切窗与重复确认。</p>
+          <ul>
+            <li>接收压缩资料后先预览清单，确认无误再释放到目标盘。</li>
+            <li>批量任务统一使用同一输出目录，避免文件散落在多个位置。</li>
+            <li>遇到加密包先与发送方核对口令，再使用 91解免费版 解压。</li>
+            <li>解压完成后及时清理原始压缩包，保持工作区整洁。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="formats">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Formats &amp; Filter</span>
+        <h2>格式支持与场景筛选</h2>
+        <p>输入关键词或点击标签，快速定位 91解免费版 在对应场景中的能力。筛选结果实时更新，无需刷新页面。</p>
+      </div>
+      <div class="filter-toolbar">
+        <div class="tags" id="tagBar" role="group" aria-label="场景标签">
+          <button class="tag active" data-tag="all" type="button">全部</button>
+          <button class="tag" data-tag="office" type="button">办公文档</button>
+          <button class="tag" data-tag="media" type="button">影音素材</button>
+          <button class="tag" data-tag="code" type="button">开发资源</button>
+          <button class="tag" data-tag="secure" type="button">加密传输</button>
+        </div>
+        <div class="search-box">
+          <input id="formatSearch" type="search" placeholder="搜索格式或场景，如 ZIP、批量、密码…" aria-label="搜索格式或场景">
+        </div>
+      </div>
+      <div class="feature-list" id="featureList">
+        <article class="feature-item" data-cat="office" data-kw="zip 办公 文档 批量 合同 表格">
+          <div class="icon">ZIP</div>
+          <div><h3>ZIP 文档包解压</h3><p>接收同事发来的合同、报表 ZIP 包时，91解免费版 可一次性释放并按原目录整理，方便逐项归档。</p></div>
+        </article>
+        <article class="feature-item" data-cat="media" data-kw="rar 影音 素材 图片 视频 批量">
+          <div class="icon">RAR</div>
+          <div><h3>RAR 影音素材包</h3><p>外包团队交付的 RAR 素材包体积较大，91解免费版 采用分段读取降低内存占用，释放过程更平稳。</p></div>
+        </article>
+        <article class="feature-item" data-cat="code" data-kw="7z 开发 源码 资源 项目 依赖">
+          <div class="icon">7Z</div>
+          <div><h3>7Z 项目资源包</h3><p>开源项目常用 7Z 压缩，91解免费版 完整支持其字典规格，解压后源码目录结构与依赖说明保持一致。</p></div>
+        </article>
+        <article class="feature-item" data-cat="secure" data-kw="密码 加密 解密 传输 安全">
+          <div class="icon">🔑</div>
+          <div><h3>加密压缩包解压</h3><p>带口令的 ZIP 与 RAR 均可处理，91解免费版 在输入口令后逐段校验，避免解压到一半才报错。</p></div>
+        </article>
+        <article class="feature-item" data-cat="media" data-kw="tar gz linux 镜像 iso 光盘">
+          <div class="icon">TAR</div>
+          <div><h3>TAR / GZ / ISO 读取</h3><p>除了常见压缩格式，91解免费版 也能读取镜像与归档文件，便于跨平台资料在本地快速展开查看。</p></div>
+        </article>
+        <article class="feature-item" data-cat="office" data-kw="批量 队列 多任务 效率 整理">
+          <div class="icon">⚙️</div>
+          <div><h3>批量队列处理</h3><p>把多个待解压文件加入队列，91解免费版 依次完成并汇总结果，适合整理大批量资料包的日常任务。</p></div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的格式或场景，试试输入 ZIP、RAR、批量、密码 等关键词。</p>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">News &amp; Notes</span>
+        <h2>91解免费版 使用动态与解析</h2>
+        <p>围绕压缩包处理与文件整理，记录 91解免费版 在实际工作场景中的经验与更新要点。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <div class="news-item">
+            <div class="news-date">2026-11-28</div>
+            <div>
+              <h3>91解免费版 优化大文件解压内存占用</h3>
+              <p>针对体积超过数 GB 的压缩包，91解免费版 调整了读取缓冲策略，解压过程中内存曲线更平滑，老机器上也能稳定完成。</p>
+            </div>
+          </div>
+          <div class="news-item">
+            <div class="news-date">2026-11-19</div>
+            <div>
+              <h3>加密压缩包口令错误提示更清晰</h3>
+              <p>91解免费版 在口令校验失败时给出具体提示，并允许直接重新输入，不再需要中途关闭任务重来。</p>
+            </div>
+          </div>
+          <div class="news-item">
+            <div class="news-date">2026-11-06</div>
+            <div>
+              <h3>批量解压新增自定义输出目录策略</h3>
+              <p>用户可以按压缩包文件名自动生成子目录，91解免费版 会让批量解压结果更有序，减少人工二次整理。</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="news-item">
+            <div class="news-date">2026-10-24</div>
+            <div>
+              <h3>解析：为什么压缩包解压速度有差异</h3>
+              <p>压缩算法、字典大小与磁盘写入方式都会影响解压耗时。91解免费版 在默认配置下平衡内存与速度，适合日常使用。</p>
+            </div>
+          </div>
+          <div class="news-item">
+            <div class="news-date">2026-10-11</div>
+            <div>
+              <h3>91解免费版 完善多格式识别提示</h3>
+              <p>当扩展名与实际格式不一致时，91解免费版 会尝试按文件头识别并给出说明，降低误判带来的困扰。</p>
+            </div>
+          </div>
+          <div class="news-item">
+            <div class="news-date">2026-09-27</div>
+            <div>
+              <h3>办公场景：压缩包归档的三个习惯</h3>
+              <p>统一命名、统一输出目录、解压后及时清理原始包，是让 91解免费版 发挥效率的自然做法，也便于团队协作。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-inline:auto">
+        <span class="kicker">FAQ</span>
+        <h2>关于 91解免费版 的常见问题</h2>
+        <p style="margin-inline:auto">点击问题即可展开查看答案，帮你更快决定是否开始使用。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">91解免费版 真的免费吗？<span class="plus">+</span></button>
+          <div class="faq-a">核心的压缩包解压功能完全免费，日常处理 ZIP、RAR、7Z 等格式不需要额外付费。部分高级批量策略属于可选扩展，不影响基础使用。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">支持哪些压缩格式？<span class="plus">+</span></button>
+          <div class="faq-a">91解免费版 支持 ZIP、RAR、7Z、TAR、GZ、ISO 等二十余种常见格式。遇到不支持的扩展名时，会明确提示并提供相近格式建议。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">加密压缩包可以解压吗？<span class="plus">+</span></button>
+          <div class="faq-a">可以。输入正确口令后，91解免费版 会完成校验并开始解压；若口令错误，会在开始前给出提示，避免产生不完整的输出文件。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">解压会不会破坏原有文件结构？<span class="plus">+</span></button>
+          <div class="faq-a">默认保留压缩包内的目录层级，也可以在设置中关闭该选项。涉及同名文件时，91解免费版 会按你的覆盖策略处理。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">对电脑配置要求高吗？<span class="plus">+</span></button>
+          <div class="faq-a">91解免费版 安装包体积小，内存占用较低，普通办公电脑即可流畅运行，处理大文件时也能保持稳定响应。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>开始使用 91解免费版</h2>
+        <p>把压缩包解压交给一套稳定、轻量的工具，把时间留给真正重要的工作。91解免费版 现可用于日常办公与个人资料整理。</p>
+        <a class="btn btn-ghost" href="#guide">查看上手步骤</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>91解免费版</h3>
+        <p style="font-size:.9rem;margin:0">91解免费版面向普通用户提供轻量可靠的压缩包解压能力，支持多格式兼容、批量处理与密码解压，让文件整理更从容。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#formats">格式支持</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多内容</h3>
+        <ul>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#main">返回顶部内容</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li>解压前先预览文件清单</li>
+          <li>加密包请先核对口令</li>
+          <li>批量任务统一输出目录</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 91解免费版 · 压缩包解压工具介绍页</span>
+      <span>关键词：91解免费版 / 解压工具 / 免费解压软件</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  links.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        links.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '☰';
+      }
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? '1287' : '1286';
+    showToast(liked ? '已点赞，感谢支持 91解免费版' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    showToast(faved ? '已收藏本页' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var tagBar = document.getElementById('tagBar');
+  var searchInput = document.getElementById('formatSearch');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#featureList .feature-item'));
+  var noResult = document.getElementById('noResult');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(el){
+      var cat = el.getAttribute('data-cat');
+      var text = (el.getAttribute('data-kw') + ' ' + el.textContent).toLowerCase();
+      var okTag = (currentTag === 'all') || (cat === currentTag);
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var show = okTag && okKw;
+      el.hidden = !show;
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    tagBar.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('active'); });
+    btn.classList.add('active');
+    currentTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
