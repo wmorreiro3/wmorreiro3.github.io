@@ -1,0 +1,1108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>撸撸撸撸撸_撸撸撸撸撸社区_撸撸撸撸撸品牌</title>
+<meta name="description" content="撸撸撸撸撸品牌官网，专注轻手工与生活创意的兴趣社区，提供撸撸撸撸撸资讯、撸撸撸撸撸课程与经验分享，带你找到同好与灵感。">
+<meta name="keywords" content="撸撸撸撸撸,撸撸撸撸撸社区,撸撸撸撸撸品牌,撸撸撸撸撸资讯">
+<meta property="og:title" content="撸撸撸撸撸_撸撸撸撸撸社区_撸撸撸撸撸品牌">
+<meta property="og:description" content="撸撸撸撸撸品牌官网，专注轻手工与生活创意的兴趣社区，提供撸撸撸撸撸资讯、撸撸撸撸撸课程与经验分享。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232a6f6a'/%3E%3Ccircle cx='22' cy='26' r='5' fill='%23f6c452'/%3E%3Ccircle cx='42' cy='26' r='5' fill='%23f6c452'/%3E%3Cpath d='M18 40 Q32 54 46 40' stroke='%23fdf8f1' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "撸撸撸撸撸",
+  "description": "撸撸撸撸撸是一个专注轻手工与生活创意的兴趣社区品牌，为用户提供撸撸撸撸撸资讯、课程与同好交流。",
+  "url": "https://www.lululululu.example.com",
+  "slogan": "把零碎时光，撸成看得见的心意",
+  "sameAs": ["https://www.lululululu.example.com/about"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "撸撸撸撸撸",
+  "url": "https://www.lululululu.example.com",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.lululululu.example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2a6f6a;
+  --brand-dark:#1c4f4b;
+  --brand-soft:#e3f1ef;
+  --accent:#f6c452;
+  --accent-deep:#d99b17;
+  --ink:#17262b;
+  --ink-2:#3f5459;
+  --muted:#6f858a;
+  --line:#d8e3e2;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 22px rgba(23,38,43,.08);
+  --shadow-lg:0 14px 40px rgba(23,38,43,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .15vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent-deep);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,248,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.25rem;letter-spacing:.02em;color:var(--brand-dark);
+  text-decoration:none;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),#3d948d);
+  display:grid;place-items:center;color:#fdf8f1;font-size:.62rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(42,111,106,.3);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;color:var(--brand-dark);font-size:.9rem;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;align-items:center;margin-left:auto}
+.nav a{
+  padding:.45rem .75rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+.search-box{display:flex;align-items:center;gap:.35rem;margin-left:.4rem}
+.search-box input{
+  width:clamp(120px,18vw,190px);padding:.5rem .7rem;font-size:.9rem;
+  border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);
+}
+.search-box input::placeholder{color:var(--muted)}
+.search-box button{
+  border:0;border-radius:10px;padding:.5rem .8rem;font-size:.88rem;
+  background:var(--brand);color:#fff;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(120% 120% at 85% 0%,#dcefee 0%,#f4f8f8 55%);
+  padding:clamp(2.4rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--brand-soft);color:var(--brand-dark);
+  padding:.3rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;letter-spacing:.04em;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.24;margin:.9rem 0 .8rem;
+  letter-spacing:-.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.06em;height:.28em;
+  background:var(--accent);opacity:.45;border-radius:4px;z-index:-1;
+}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-2);margin:0 0 1.4rem;max-width:34em}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:12px;padding:.75rem 1.4rem;font-size:.96rem;font-weight:600;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+  text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(42,111,106,.26)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:var(--card);color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:clamp(1rem,2.5vw,2.2rem);flex-wrap:wrap}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:6px solid #fff;background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;bottom:14px;left:14px;right:14px;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(6px);
+  border-radius:14px;padding:.65rem .9rem;font-size:.85rem;color:var(--ink-2);
+  display:flex;justify-content:space-between;gap:.8rem;align-items:center;
+}
+.hero-badge b{color:var(--brand-dark)}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{max-width:44em;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.section-head .kicker{font-size:.82rem;font-weight:700;letter-spacing:.12em;color:var(--brand);text-transform:uppercase}
+.section-head h2{font-size:clamp(1.45rem,2.8vw,2.05rem);line-height:1.3;margin:.35rem 0 .6rem}
+.section-head p{color:var(--ink-2);margin:0}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* what grid */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd8d5}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);font-size:1.25rem;margin-bottom:.7rem;color:var(--brand-dark);
+}
+.feature h3{font-size:1.05rem;margin:.2rem 0 .45rem}
+.feature p{margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* filters */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.3rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.42rem .95rem;font-size:.88rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{margin-left:auto;font-size:.85rem;color:var(--muted)}
+
+/* knowledge cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.kcard{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.kcard:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.kcard figure{margin:0;position:relative;overflow:hidden;background:var(--brand-soft)}
+.kcard figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.kcard:hover figure img{transform:scale(1.05)}
+.kcard .tag{
+  position:absolute;top:12px;left:12px;background:rgba(255,255,255,.93);
+  color:var(--brand-dark);font-size:.76rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;
+}
+.kcard-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.kcard-body h3{font-size:1.06rem;line-height:1.4;margin:0}
+.kcard-body p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.kmeta{display:flex;align-items:center;gap:.8rem;font-size:.82rem;color:var(--muted);margin-top:auto;padding-top:.6rem;flex-wrap:wrap}
+.kmeta .grow{flex:1}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.3rem .7rem;font-size:.8rem;color:var(--ink-2);display:inline-flex;gap:.3rem;align-items:center;
+  transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn[data-liked="true"]{background:#fdeaea;border-color:#e8a3a3;color:#b33a3a}
+.fav-btn[data-fav="true"]{background:var(--brand-soft);border-color:#9ccbc6;color:var(--brand-dark)}
+
+/* schedule table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:var(--card)}
+table{width:100%;border-collapse:collapse;font-size:.93rem;min-width:560px}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand-dark);font-weight:700;font-size:.88rem}
+tbody tr:hover{background:#f7fbfa}
+tbody tr:last-child td{border-bottom:0}
+td .pill{background:#f3f6f6;border-radius:999px;padding:.15rem .6rem;font-size:.8rem;color:var(--ink-2)}
+
+/* voices */
+.voice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.2rem}
+.voice{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;flex-direction:column;gap:.8rem;transition:transform .2s,box-shadow .2s;
+}
+.voice:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.voice-top{display:flex;gap:.75rem;align-items:center}
+.voice-top img{width:48px;height:48px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.voice-top b{display:block;font-size:.95rem}
+.voice-top span{font-size:.8rem;color:var(--muted)}
+.voice p{margin:0;font-size:.93rem;color:var(--ink-2)}
+.voice-more{
+  margin-top:auto;border:1px dashed var(--line);background:transparent;border-radius:10px;
+  padding:.45rem .7rem;font-size:.85rem;color:var(--brand-dark);
+}
+.voice-more:hover{background:var(--brand-soft)}
+.voice-extra{display:none;font-size:.88rem;color:var(--ink-2);border-left:3px solid var(--accent);padding-left:.7rem}
+.voice-extra.open{display:block}
+
+/* faq */
+.faq{display:flex;flex-direction:column;gap:.7rem;max-width:860px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;
+  font-size:1rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7fbfa}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1.05rem;font-size:.93rem;color:var(--ink-2);display:none}
+.faq-item.open .faq-a{display:block}
+
+/* forum */
+.thread-list{display:grid;gap:.6rem}
+.thread{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.85rem 1.05rem;display:flex;gap:.9rem;align-items:center;flex-wrap:wrap;
+  transition:border-color .2s,box-shadow .2s;
+}
+.thread:hover{border-color:#bcd8d5;box-shadow:var(--shadow)}
+.thread .ttl{font-weight:600;font-size:.96rem;flex:1;min-width:12rem}
+.thread .who{font-size:.83rem;color:var(--muted)}
+.thread .reply{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.28rem .7rem;font-size:.8rem;color:var(--brand-dark);
+}
+.thread .reply:hover{background:var(--brand-soft)}
+.thread .reply span{font-variant-numeric:tabular-nums}
+
+/* copy / toast */
+.copy-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.1rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+  box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),#2f8a83);
+  color:#eaf5f4;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.2rem 0 .6rem;line-height:1.35}
+.cta-band p{margin:0 0 1rem;color:#cfe6e3}
+.cta-band .btn-primary{background:var(--accent);color:#3a2b00;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.cta-band .btn-primary:hover{background:#ffd35e}
+.cta-band .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)}
+.cta-list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;font-size:.93rem}
+.cta-list li{display:flex;gap:.55rem;align-items:flex-start}
+.cta-list li::before{content:"✓";color:var(--accent);font-weight:700}
+
+/* footer */
+.site-footer{background:#12262b;color:#b9c9cb;margin-top:clamp(2rem,5vw,3.5rem);padding:clamp(2rem,4vw,3rem) 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem}
+.site-footer a{color:#b9c9cb}
+.site-footer a:hover{color:#fff}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.83rem;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:120;
+  width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;
+  font-size:1.1rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* empty state */
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);font-size:.95rem;
+}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,38,43,.55);z-index:300;
+  display:none;place-items:center;padding:1rem;backdrop-filter:blur(2px);
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--card);border-radius:18px;width:min(520px,94vw);padding:1.4rem 1.5rem;
+  box-shadow:var(--shadow-lg);max-height:84vh;overflow:auto;
+}
+.modal h3{margin:.2rem 0 .6rem;font-size:1.15rem}
+.modal p{font-size:.93rem;color:var(--ink-2);margin:.4rem 0}
+.modal label{display:block;font-size:.86rem;color:var(--ink-2);margin:.8rem 0 .25rem}
+.modal input[type="text"],.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;font-size:.92rem;font-family:inherit;
+  color:var(--ink);background:#fbfdfd;
+}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.2rem}
+.modal-actions button{border-radius:10px;padding:.6rem 1.1rem;font-size:.92rem;border:1px solid var(--line);background:var(--card);color:var(--ink-2)}
+.modal-actions button.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+.modal-actions button:hover{filter:brightness(.96)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:.6rem;margin-top:.6rem;gap:.25rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .8rem}
+  .search-box{margin:0;width:100%}
+  .search-box input{flex:1;width:auto}
+  .filter-note{margin-left:0;width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{border-radius:18px}
+  .hero-figure{border-width:4px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="撸撸撸撸撸 首页">
+      <span class="logo-mark" aria-hidden="true">撸</span>
+      <span>撸撸撸撸撸</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#about">关于我们</a>
+      <a href="#topics">话题广场</a>
+      <a href="#guides">上手指南</a>
+      <a href="#schedule">每月课表</a>
+      <a href="#voices">同好说</a>
+      <a href="#forum">问答互助</a>
+      <a href="#faq">常见疑问</a>
+      <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜索话题/指南" aria-label="搜索关键词">
+        <button type="submit">搜索</button>
+      </form>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">轻手工 · 慢生活 · 同好社群</span>
+        <h1>撸撸撸撸撸，把零碎时光<em>撸成看得见的心意</em></h1>
+        <p class="lead">撸撸撸撸撸是一个面向普通人的兴趣社区与生活品牌：我们相信动手的过程本身就是休息。这里有一起动手的伙伴、看得懂的上手指南，以及每月不断更新的线下小聚。无论你是刚入门的上班族，还是已经攒了一柜子作品的资深玩家，都能在撸撸撸撸撸找到舒适的节奏。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#guides">看看上手指南</a>
+          <a class="btn btn-ghost" href="#topics">逛话题广场</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>12.6 万</strong><span>社区成员</span></div>
+          <div class="stat"><strong>380+</strong><span>活动场次</span></div>
+          <div class="stat"><strong>4.8 分</strong><span>活动口碑</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=900&q=70" alt="撸撸撸撸撸线下手作小聚现场，成员围坐桌前一起动手制作" loading="eager" width="900" height="675">
+        <figcaption class="hero-badge">
+          <span><b>本周主题：</b>冬日暖色小物</span>
+          <span>已报名 68 人</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">About</span>
+        <h2>我们是怎样一群人</h2>
+        <p>撸撸撸撸撸诞生于一次周末的手工尝试：几位同事用废布头做了几件小物，意外发现专注做完一件小东西之后，疲惫感真的减轻了不少。从那以后，撸撸撸撸撸逐渐长成一个以「动手」为核心的生活方式品牌，把兴趣、陪伴和记录放在同样重要的位置。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🧵</div>
+          <h3>零基础也敢开始</h3>
+          <p>我们把入门拆成十五分钟能完成的小步骤，第一次动手不需要买一整套工具。撸撸撸撸撸的指南都经过社区测试，写清楚「做什么、用什么、哪里容易失败」。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>有人一起才不会放弃</h3>
+          <p>一个人做手工，很容易做到一半就放下。撸撸撸撸撸用小班、主题局和线上打卡把节奏固定下来，让同城同好互相看见，也互相提醒。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🌿</div>
+          <h3>材料与生活都讲究</h3>
+          <p>社区长期讨论材料的选择、保存与回收。撸撸撸撸撸不鼓励囤积，也反对一次性消耗，更推荐把常用材料做精、做久。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">📸</div>
+          <h3>作品值得被认真记录</h3>
+          <p>撸撸撸撸撸鼓励把过程记下来：拍摄角度、配色心得、失败尝试都可以成为下一次的参考，也让新手少走弯路。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Topics</span>
+        <h2>撸撸撸撸撸话题广场</h2>
+        <p>按兴趣挑选内容，也可以直接在上方搜索框输入关键词进行筛选。每个话题都配有可操作的步骤与材料清单，适合边看边做。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="话题筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="入门" aria-pressed="false">入门</button>
+        <button class="chip" data-filter="织趣" aria-pressed="false">织趣</button>
+        <button class="chip" data-filter="拼搭" aria-pressed="false">拼搭</button>
+        <button class="chip" data-filter="节庆" aria-pressed="false">节庆</button>
+        <button class="chip" data-filter="收纳" aria-pressed="false">收纳</button>
+        <span class="filter-note" id="filterNote" aria-live="polite">共 6 个话题</span>
+      </div>
+
+      <div class="card-grid" id="topicGrid">
+
+        <article class="kcard" data-cat="入门">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=700&q=70" alt="撸撸撸撸撸入门话题：新手材料包里摆放整齐的线材与工具" loading="lazy" width="700" height="438">
+            <span class="tag">入门</span>
+          </figure>
+          <div class="kcard-body">
+            <h3>第一次动手：一只小杯垫的完整流程</h3>
+            <p>从剪裁到收边，全流程不超过五十分钟。撸撸撸撸撸建议先用家中闲置布料练习手感，再决定是否入手更专业的工具。</p>
+            <div class="kmeta">
+              <span>2026/12/1</span>
+              <span class="grow"></span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ 128</button>
+              <button class="fav-btn" data-fav="false" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="kcard" data-cat="织趣">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1611021061285-16c871740efa?auto=format&fit=crop&w=700&q=70" alt="撸撸撸撸撸织趣话题：冬季围巾编织过程中的毛线与针具" loading="lazy" width="700" height="438">
+            <span class="tag">织趣</span>
+          </figure>
+          <div class="kcard-body">
+            <h3>围巾的季节：从选线到收针的三次修正</h3>
+            <p>常见问题集中在针号与手感上。撸撸撸撸撸整理了三位成员的返工记录，把它们并排放在一起看，问题就清晰了很多。</p>
+            <div class="kmeta">
+              <span>2026/11/26</span>
+              <span class="grow"></span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ 96</button>
+              <button class="fav-btn" data-fav="false" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="kcard" data-cat="拼搭">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=700&q=70" alt="撸撸撸撸撸拼搭话题：桌面上的小型拼搭模型与零件分类盒" loading="lazy" width="700" height="438">
+            <span class="tag">拼搭</span>
+          </figure>
+          <div class="kcard-body">
+            <h3>一张桌子上的微缩街区</h3>
+            <p>不用大连胜，先做三个相邻立面。撸撸撸撸撸强调比例统一比细节密度更重要，先定好尺寸，再慢慢加路上的小东西。</p>
+            <div class="kmeta">
+              <span>2026/11/19</span>
+              <span class="grow"></span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ 84</button>
+              <button class="fav-btn" data-fav="false" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="kcard" data-cat="节庆">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1513885535751-8b9238bd345a?auto=format&fit=crop&w=700&q=70" alt="撸撸撸撸撸节庆话题：冬日暖色小挂饰的桌面展示" loading="lazy" width="700" height="438">
+            <span class="tag">节庆</span>
+          </figure>
+          <div class="kcard-body">
+            <h3>十二月的礼物，自己动手更有分量</h3>
+            <p>一份三十元以内的小礼物，怎样做得体面又不浪费？撸撸撸撸撸建议把预算放在包装与卡片上，主体小而精即可。</p>
+            <div class="kmeta">
+              <span>2026/12/2</span>
+              <span class="grow"></span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ 143</button>
+              <button class="fav-btn" data-fav="false" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="kcard" data-cat="收纳">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1483058712412-4245e9b90334?auto=format&fit=crop&w=700&q=70" alt="撸撸撸撸撸收纳话题：桌面与抽屉里的手工材料整理方式" loading="lazy" width="700" height="438">
+            <span class="tag">收纳</span>
+          </figure>
+          <div class="kcard-body">
+            <h3>让材料看得见，才不会被忘记</h3>
+            <p>透明盒、标签与固定位置，是撸撸撸撸撸讨论最多的三件事。整理好工作角之后，动手的频率往往也会明显提高。</p>
+            <div class="kmeta">
+              <span>2026/11/11</span>
+              <span class="grow"></span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ 71</button>
+              <button class="fav-btn" data-fav="false" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="kcard" data-cat="入门">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=700&q=70" alt="撸撸撸撸撸入门话题：桌面上摊开的工具与半成品手工物件" loading="lazy" width="700" height="438">
+            <span class="tag">入门</span>
+          </figure>
+          <div class="kcard-body">
+            <h3>动手前问自己三个问题</h3>
+            <p>时间够不够、桌子够不够、做完送给谁。撸撸撸撸撸把这三个问题当作入门前的固定检查，可以避免很多半途而废的遗憾。</p>
+            <div class="kmeta">
+              <span>2026/10/28</span>
+              <span class="grow"></span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ 58</button>
+              <button class="fav-btn" data-fav="false" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="guides" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Guides</span>
+        <h2>撸撸撸撸撸上手三步法</h2>
+        <p>不必一开始就把事情做复杂。我们把这些年在社区里反复验证的节奏归纳成三步，适合在任何一个空闲的晚上开始。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">①</div>
+          <h3>第一步：选一个十五分钟能结束的小目标</h3>
+          <p>目标越小，完成率越高。撸撸撸撸撸建议第一件作品只做单一功能的小物，比如杯垫、小袋或书签。完成后立刻拍照记录，这是形成习惯的关键一步。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">②</div>
+          <h3>第二步：把工具摊开，把手机放远</h3>
+          <p>桌面只保留当前步骤需要的两三样东西，能显著减少分心。撸撸撸撸撸的小聚现场会设一个「手机篮」，很多人发现专注半小时之后，心情会明显松下来。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">③</div>
+          <h3>第三步：把作品送出去或讲出来</h3>
+          <p>作品有了去处，过程才会被记住。可以送给朋友，也可以在撸撸撸撸撸写下制作记录。被看见的分享会带来下一轮的动手动力。</p>
+        </article>
+      </div>
+
+      <div class="copy-bar">
+        <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+        <button class="btn btn-ghost" id="openSubmit" type="button">投稿 / 分享经验</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Schedule</span>
+        <h2>十二月撸撸撸撸撸活动课表</h2>
+        <p>线下小聚均为限额形式，每场控制在十五人以内，方便彼此照顾进度。新手场会额外准备备用材料，不必担心带错工具。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">撸撸撸撸撸十二月活动课表</caption>
+          <thead>
+            <tr>
+              <th scope="col">日期</th>
+              <th scope="col">主题</th>
+              <th scope="col">适合人群</th>
+              <th scope="col">时长</th>
+              <th scope="col">状态</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>12月06日（周日）</td>
+              <td>冬日暖色小物入门局</td>
+              <td>完全新手</td>
+              <td>2 小时</td>
+              <td><span class="pill">可报名</span></td>
+            </tr>
+            <tr>
+              <td>12月13日（周日）</td>
+              <td>围巾与手套的收针互助</td>
+              <td>有基础者</td>
+              <td>2.5 小时</td>
+              <td><span class="pill">名额紧张</span></td>
+            </tr>
+            <tr>
+              <td>12月20日（周日）</td>
+              <td>桌面微缩街区拼搭</td>
+              <td>爱好搭建者</td>
+              <td>3 小时</td>
+              <td><span class="pill">可报名</span></td>
+            </tr>
+            <tr>
+              <td>12月27日（周日）</td>
+              <td>年度作品交换与复盘</td>
+              <td>全体成员</td>
+              <td>2 小时</td>
+              <td><span class="pill">已满</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Voices</span>
+        <h2>同好说：撸撸撸撸撸里的真实改变</h2>
+        <p>这些分享来自不同城市的成员，有人为了减压开始，有人为了送礼物开始，也有人只是想认识点新朋友。</p>
+      </div>
+      <div class="voice-grid">
+
+        <article class="voice">
+          <div class="voice-top">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70" alt="成员周听雨的头像照片" loading="lazy" width="200" height="200">
+            <div>
+              <b>周听雨</b>
+              <span>杭州 · 加入 1 年 3 个月</span>
+            </div>
+          </div>
+          <p>最开始我只是想找个不用看屏幕的晚上。后来每周天晚上固定动手一小时，成了我最期待的休息方式。</p>
+          <div class="voice-extra" id="vx1">她说，自己完成的第一件作品是一个歪斜的杯垫，至今还放在办公桌上。现在她会在活动里带新朋友，告诉他们「做得不整齐也没关系，先完成，再谈好看」。</div>
+          <button class="voice-more" data-target="vx1" aria-expanded="false">展开她的更多故事</button>
+        </article>
+
+        <article class="voice">
+          <div class="voice-top">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="成员陈叙的头像照片" loading="lazy" width="200" height="200">
+            <div>
+              <b>陈叙</b>
+              <span>成都 · 加入 8 个月</span>
+            </div>
+          </div>
+          <p>我在撸撸撸撸撸学会了分区收纳，桌面清爽之后，动手的阻力小了很多，连加班的频率都好像降下来了。</p>
+          <div class="voice-extra" id="vx2">他把收纳经验整理成了一份材料清单，放在社区里供新人参考。他提到，真正有用的不是更多盒子，而是「每样东西都有固定位置」这个习惯。</div>
+          <button class="voice-more" data-target="vx2" aria-expanded="false">展开他的收纳心得</button>
+        </article>
+
+        <article class="voice">
+          <div class="voice-top">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=70" alt="成员林知夏的头像照片" loading="lazy" width="200" height="200">
+            <div>
+              <b>林知夏</b>
+              <span>南京 · 加入 2 年</span>
+            </div>
+          </div>
+          <p>去年十二月做了六份小礼物，今年春节收到的反馈比往年都好。亲手做的东西，收的人确实能感觉到。</p>
+          <div class="voice-extra" id="vx3">她总结出一个原则：与其追求复杂工艺，不如把配色和包装做好。她的礼物清单里，大部分材料成本都在三十元以内。</div>
+          <button class="voice-more" data-target="vx3" aria-expanded="false">展开她的礼物清单</button>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="forum">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Community</span>
+        <h2>问答互助：大家都在聊什么</h2>
+        <p>点击「想看」按钮，可以查看这条讨论的互动热度，也为它记一次喜欢。热闹的老帖会被顶到更显眼的位置。</p>
+      </div>
+      <div class="thread-list" id="threadList">
+
+        <article class="thread" data-title="新手买的第一套工具有哪些可以不买">
+          <span class="ttl">新手买的第一套工具有哪些可以不买？</span>
+          <span class="who">发帖人：小满 · 12 分钟前</span>
+          <button class="reply" type="button">想看 <span>37</span></button>
+        </article>
+
+        <article class="thread" data-title="做完的成品放不下 怎么处理">
+          <span class="ttl">做完的成品越攒越多，放不下怎么办？</span>
+          <span class="who">发帖人：阿枝 · 1 小时前</span>
+          <button class="reply" type="button">想看 <span>24</span></button>
+        </article>
+
+        <article class="thread" data-title="冬天手冷 影响精细操作吗">
+          <span class="ttl">冬天手冷会影响精细操作吗，有没有缓解办法？</span>
+          <span class="who">发帖人：北纬四度 · 昨天</span>
+          <button class="reply" type="button">想看 <span>18</span></button>
+        </article>
+
+        <article class="thread" data-title="线材受潮之后还能不能继续用">
+          <span class="ttl">线材受潮之后还能不能继续用？</span>
+          <span class="who">发帖人：南岸 · 2 天前</span>
+          <button class="reply" type="button">想看 <span>12</span></button>
+        </article>
+
+        <article class="thread" data-title="节日活动 有没有一起拼团的">
+          <span class="ttl">节日活动，有没有同城一起拼材料包的？</span>
+          <span class="who">发帖人：橘子皮 · 3 天前</span>
+          <button class="reply" type="button">想看 <span>9</span></button>
+        </article>
+
+      </div>
+      <div class="copy-bar">
+        <button class="btn btn-ghost" id="openSubmit2" type="button">我也想问 / 投稿</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于撸撸撸撸撸的常见疑问</h2>
+        <p>下面是新成员最常问到的几个问题，点击标题即可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">完全没接触过手工，可以直接参加线下小聚吗？<span class="sign">+</span></button>
+          <div class="faq-a">可以。撸撸撸撸撸的新手场专门为零基础成员准备，现场会提供备用材料和工具，也会安排一位老成员在旁边协助。你只需要带一支笔和一个愿意尝试的心情。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">需要自己买很多装备吗？<span class="sign">+</span></button>
+          <div class="faq-a">不需要。我们建议先用家里现成的东西完成两到三件作品，再根据真实需求补充工具。社区里的材料清单会标明「必备」与「可以稍后考虑」，避免不必要的开销。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">撸撸撸撸撸的活动有年龄限制吗？<span class="sign">+</span></button>
+          <div class="faq-a">大多数活动适合十六岁以上成员独立参与；部分涉及细小零件和工具的场次会有明确提示。亲子场会单独标注，并在报名时说明陪同要求。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我在其他城市，也能参与吗？<span class="sign">+</span></button>
+          <div class="faq-a">线上部分对所有成员开放，包括每月主题打卡和问答互助。线下小聚目前以几座常驻城市为主，新城市的开启会提前在社区公示，并邀请本地成员一起筹备。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作品和照片发布后，版权归谁？<span class="sign">+</span></button>
+          <div class="faq-a">作品与照片的版权始终属于创作者本人。撸撸撸撸撸仅在获得授权后用于社区展示与回顾，并会在明显位置标注作者信息。如需撤下内容，可以随时联系我们。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#eaf5f4">Join</span>
+          <h2>这个十二月，和撸撸撸撸撸一起动手</h2>
+          <p>加入社区不需要付费，也不要求你立刻做出什么。先来看看别人的过程，再决定要不要在某个晚上也坐下来动手。</p>
+          <a class="btn btn-primary" href="#schedule" style="margin-right:.6rem">查看活动课表</a>
+          <a class="btn btn-ghost" href="#topics">浏览话题广场</a>
+        </div>
+        <ul class="cta-list">
+          <li>每月主题打卡，完成率看得见</li>
+          <li>线下小班制，十五人以内</li>
+          <li>新手手册与材料清单随时查阅</li>
+          <li>问答互助，问题当天有回应</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>撸撸撸撸撸</h3>
+        <p>一个以动手为核心的生活方式品牌与兴趣社区。我们相信，专注做完一件小事，是普通人最容易获得的松弛感。</p>
+        <p>把零碎时光，撸成看得见的心意。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul class="footer-links">
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#topics">话题广场</a></li>
+          <li><a href="#guides">上手三步法</a></li>
+          <li><a href="#schedule">每月课表</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>社区服务</h3>
+        <ul class="footer-links">
+          <li><a href="#voices">同好说</a></li>
+          <li><a href="#forum">问答互助</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#join">加入我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <p>合作与内容建议：<a href="#join">留言给我们</a></p>
+        <p>社区邮箱：hello@lululululu.example.com</p>
+        <p>工作时间：周一至周五 10:00–18:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 撸撸撸撸撸 · 保留所有权利</span>
+      <span>页面内容为社区经验整理，实际操作请结合自身情况判断。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitMask" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿 · 分享你的撸撸撸撸撸经验</h3>
+    <p>把一次动手过程写下来，可能就是别人的开始。内容会在三个工作日内审核，通过后展示在话题广场。</p>
+    <label for="subName">你的昵称</label>
+    <input type="text" id="subName" placeholder="例如：西窗听雨" maxlength="20">
+    <label for="subTitle">主题</label>
+    <input type="text" id="subTitle" placeholder="例如：第一次独立完成的礼物" maxlength="40">
+    <label for="subBody">内容概要</label>
+    <textarea id="subBody" rows="4" placeholder="写下材料、步骤，以及最想提醒新手的一句话" maxlength="300"></textarea>
+    <div class="modal-actions">
+      <button type="button" id="submitCancel">稍后再说</button>
+      <button type="button" class="primary" id="submitSend">提交稿件</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 同好说 展开更多 */
+  document.querySelectorAll('.voice-more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var target = document.getElementById(btn.dataset.target);
+      if(!target) return;
+      var open = target.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起故事' : '展开更多';
+    });
+  });
+
+  /* 话题标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#topicGrid .kcard');
+  var filterNote = document.getElementById('filterNote');
+  var searchInput = document.getElementById('searchInput');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.dataset.cat;
+      var text = card.textContent.toLowerCase();
+      var catOk = (activeCat === 'all') || (cat === activeCat);
+      var kwOk = (!kw) || text.indexOf(kw) > -1 || cat.toLowerCase().indexOf(kw) > -1;
+      var ok = catOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var empty = document.querySelector('#topicGrid .empty');
+    if(empty) empty.remove();
+    if(shown === 0){
+      var div = document.createElement('div');
+      div.className = 'empty';
+      div.textContent = '没有找到匹配的撸撸撸撸撸话题，换一个关键词或切换分类试试。';
+      document.getElementById('topicGrid').appendChild(div);
+      filterNote.textContent = '共 0 个话题';
+    }else{
+      filterNote.textContent = '共 ' + shown + ' 个话题';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    showToast('已按关键词筛选话题');
+    var target = document.getElementById('topics');
+    if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.dataset.liked === 'true';
+      var num = parseInt(btn.textContent.replace(/[^\d]/g,''), 10) || 0;
+      num = liked ? num - 1 : num + 1;
+      btn.dataset.liked = liked ? 'false' : 'true';
+      btn.setAttribute('aria-pressed', liked ? 'false' : 'true');
+      btn.textContent = (liked ? '♡ ' : '♥ ') + num;
+      if(!liked) showToast('已点赞，感谢支持');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var fav = btn.dataset.fav === 'true';
+      btn.dataset.fav = fav ? 'false' : 'true';
+      btn.setAttribute('aria-pressed', fav ? 'false' : 'true');
+      btn.textContent = fav ? '收藏' : '已收藏';
+      showToast(fav ? '已取消收藏' : '已加入收藏，稍后可在个人页查看');
+    });
+  });
+
+  /* 讨论热度 */
+  document.querySelectorAll('.thread .reply').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      span.textContent = n + 1;
+      btn.style.background = '#e3f1ef';
+      btn.style.borderColor = '#9ccbc6';
+      showToast('已为这条讨论记一次热度');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，快分享给同好吧'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ fallback(url, done); });
+    }else{
+      fallback(url, done);
+    }
+  });
+  function fallback(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* 投稿弹窗 */
+  var mask = document.getElementById('submitMask');
+  function openModal(){ mask.classList.add('show'); document.getElementById('subName').focus(); }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  document.getElementById('openSubmit2').addEventListener('click', openModal);
+  document.getElementById('submitCancel').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var title = document.getElementById('subTitle').value.trim();
+    if(!name || !title){
+      showToast('请先填写昵称和主题');
+      return;
+    }
+    closeModal();
+    showToast('稿件已提交，三个工作日内回复你');
+    document.getElementById('subName').value = '';
+    document.getElementById('subTitle').value = '';
+    document.getElementById('subBody').value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航当前项高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = nav.querySelectorAll('a[href^="#"]');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          navLinks.forEach(function(l){
+            if(l.getAttribute('href') === id){ l.setAttribute('aria-current','true'); }
+            else{ l.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+  </html>
